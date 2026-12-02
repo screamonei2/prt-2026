@@ -1,0 +1,9 @@
+{
+  "name": "prt-2026-framer-snapshot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "High-fidelity runtime snapshot of the published Framer site.",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
