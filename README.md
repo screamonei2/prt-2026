@@ -24,5 +24,10 @@ Included routes:
 - `/work/allegiant/`
 - `/404.html`
 
+SEO support files are included at `/robots.txt` and `/sitemap.xml`. Each case
+study has unique metadata, social sharing imagery, and JSON-LD structured data.
+The local server also returns correct 404 responses, supports HEAD requests,
+compresses text responses, and adds baseline security headers.
+
 `Import_3D_OBJ_FBX.tsx` is retained as the editable Framer code component that
 was previously synchronized through GitHub Link.
