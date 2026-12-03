@@ -1,12 +1,19 @@
-# PRT 2026
+# Nei Santos — Product Design Portfolio
 
-High-fidelity snapshot of the published Framer runtime from
-`https://sociable-seat-326545.framer.app/`.
+Independent, self-hosted portfolio built with semantic HTML, modern CSS and
+small progressive-enhancement JavaScript.
 
-The generated HTML preserves the Framer layout, responsive breakpoints,
-interactions, animations, CMS-rendered case studies, and code-component
-runtime. Framer-generated JavaScript, fonts, images, and other assets continue
-to load from Framer's CDN so the snapshot matches the published build.
+The project owns and serves its complete runtime:
+
+- local images and galleries;
+- local Inter and Bebas Neue webfonts;
+- responsive layout and navigation;
+- reveal, cursor, parallax and page-transition interactions;
+- accessible image lightbox;
+- unique metadata and structured data for every case study;
+- local `robots.txt` and `sitemap.xml`.
+
+No site-builder runtime, CDN, tracking endpoint or remote code is required.
 
 ## Run locally
 
@@ -16,7 +23,7 @@ npm start
 
 Open `http://localhost:4173`.
 
-Included routes:
+## Routes
 
 - `/`
 - `/work/global-forest-watch-pro/`
@@ -24,10 +31,10 @@ Included routes:
 - `/work/allegiant/`
 - `/404.html`
 
-SEO support files are included at `/robots.txt` and `/sitemap.xml`. Each case
-study has unique metadata, social sharing imagery, and JSON-LD structured data.
-The local server also returns correct 404 responses, supports HEAD requests,
-compresses text responses, and adds baseline security headers.
+## Structure
 
-`Import_3D_OBJ_FBX.tsx` is retained as the editable Framer code component that
-was previously synchronized through GitHub Link.
+- `assets/css/styles.css` — shared visual system and responsive layout
+- `assets/js/main.js` — interactions and progressive enhancement
+- `assets/images/` — locally hosted project imagery
+- `assets/fonts/` — locally hosted webfonts
+- `server.mjs` — dependency-free local static server

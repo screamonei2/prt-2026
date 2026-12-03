@@ -1,8 +1,8 @@
 {
-  "name": "prt-2026-framer-snapshot",
-  "version": "1.0.0",
+  "name": "nei-santos-portfolio",
+  "version": "2.0.0",
   "private": true,
-  "description": "High-fidelity runtime snapshot of the published Framer site.",
+  "description": "Independent portfolio of product designer and strategist Nei Santos.",
   "scripts": {
     "start": "node server.mjs"
   }

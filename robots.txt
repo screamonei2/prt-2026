@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sociable-seat-326545.framer.app/sitemap.xml
+Sitemap: https://nspd.com.br/sitemap.xml
